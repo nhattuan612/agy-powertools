@@ -1,152 +1,143 @@
 <div align="center">
   <img src="assets/logo.svg" width="72" height="72" alt="Agy Powertools Logo" />
   <h1>Agy Powertools</h1>
-  <p><strong>Antigravity 2.0 原生增强插件</strong></p>
-  <p>12 种界面语言、上下文与用量统计、紧凑排版、会话分支与编辑、多账号切换、免 TUN 代理、多设备同步、SSH 与 WSL2 支持</p>
+  <p><strong>Plugin mở rộng giao diện nguyên bản cho Antigravity 2.0</strong></p>
+  <p>Giao diện đa ngôn ngữ, thống kê Context &amp; mức sử dụng, bố cục gọn, phân nhánh &amp; sửa tin nhắn, chuyển đổi nhiều tài khoản, Proxy không cần TUN, hỗ trợ SSH &amp; WSL2</p>
   <!-- plugin-badges:start -->
   <p>
     <a href="https://github.com/WhiteBr1ck/agy-powertools/releases"><img src="https://img.shields.io/github/v/release/WhiteBr1ck/agy-powertools?label=Release&color=2563eb" height="20" alt="Release" /></a>
     <a href="https://github.com/WhiteBr1ck/agy-powertools/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/WhiteBr1ck/agy-powertools/ci.yml?label=CI" height="20" alt="CI" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/github/license/WhiteBr1ck/agy-powertools?label=License&color=16a34a" height="20" alt="MIT License" /></a>
-    <img src="https://img.shields.io/badge/Antigravity-2.35.x-0f172a" height="20" alt="Antigravity 2.35.x" />
+    <img src="https://img.shields.io/badge/Antigravity-2.35.0-0f172a" height="20" alt="Antigravity 2.35.0" />
     <img src="https://img.shields.io/badge/Node.js-%3E%3D22.13-339933" height="20" alt="Node.js >= 22.13" />
     <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20WSL2-475569" height="20" alt="Platform" />
   </p>
   <!-- plugin-badges:end -->
-  <p><strong>简体中文</strong> | <a href="docs/README_ZH_TW.md">繁體中文</a> | <a href="README_EN.md">English</a> | <a href="docs/README_FR.md">Français</a> | <a href="docs/README_JA.md">日本語</a> | <a href="docs/README_KO.md">한국어</a> | <a href="docs/README_DE.md">Deutsch</a> | <a href="docs/README_ES.md">Español</a> | <a href="docs/README_RU.md">Русский</a> | <a href="docs/README_VI.md">Tiếng Việt</a> | <a href="docs/README_PT_BR.md">Português (BR)</a> | <a href="docs/README_TR.md">Türkçe</a></p>
+  <p><a href="https://github.com/WhiteBr1ck/agy-powertools/blob/main/README.md">简体中文</a> | <a href="docs/README_ZH_TW.md">繁體中文</a> | <a href="docs/README_EN.md">English</a> | <a href="docs/README_FR.md">Français</a> | <a href="docs/README_JA.md">日本語</a> | <a href="docs/README_KO.md">한국어</a> | <a href="docs/README_DE.md">Deutsch</a> | <a href="docs/README_ES.md">Español</a> | <a href="docs/README_RU.md">Русский</a> | <strong>Tiếng Việt</strong> | <a href="docs/README_PT_BR.md">Português (BR)</a> | <a href="docs/README_TR.md">Türkçe</a></p>
   <p>
-    <a href="#界面预览">界面预览</a> |
-    <a href="#主要功能">主要功能</a> |
-    <a href="#安装与卸载">安装与卸载</a> |
-    <a href="#配置说明">配置说明</a> |
-    <a href="#更新日志">更新日志</a>
+    <a href="#anh-chup-man-hinh">Ảnh chụp màn hình</a> |
+    <a href="#tinh-nang">Tính năng</a> |
+    <a href="#cai-dat">Cài đặt</a> |
+    <a href="#cau-hinh">Cấu hình</a> |
+    <a href="#lich-su-phien-ban">Lịch sử phiên bản</a>
   </p>
 </div>
 
 <p align="center">
-  <img src="docs/images/hero-workspace.png" alt="Agy Powertools 使用界面" width="100%" />
+  <img src="docs/images/hero-workspace.png" alt="Giao diện làm việc Agy Powertools" width="100%" />
 </p>
 
-> 通过本机调试接口挂载在 Antigravity 2.0 内部，只读解析本地 SQLite 和 JSONL 会话记录，不修改客户端安装文件，也不打开外部网页。
+> Gắn vào Antigravity 2.0 qua giao diện debug cục bộ và chỉ đọc các tệp session SQLite và JSONL cục bộ ở chế độ chỉ đọc. Plugin không sửa đổi tệp cài đặt của ứng dụng và không mở trang web bên ngoài.
+>
+> **Bản Fork Tiếng Việt (đồng bộ v2.18.0):** Gói ngôn ngữ Tiếng Việt (`vi`) đóng góp qua [PR #112](https://github.com/WhiteBr1ck/agy-powertools/pull/112) đã được gộp chính thức vào [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) từ bản `v2.16.13`. Nhánh này còn tích hợp thêm tính năng hiển thị Ghi chú phát hành theo ngôn ngữ đang chọn ([PR #198](https://github.com/WhiteBr1ck/agy-powertools/pull/198)).
 
 ---
 
-## 界面预览
+<a id="anh-chup-man-hinh"></a>
+## Ảnh chụp màn hình
 
 <table>
   <tr>
-    <th width="50%">上下文、生成速度与双环额度</th>
-    <th width="50%">右侧任务进度、当前额度与子智能体</th>
+    <th width="50%">Context Window &amp; Thống kê tốc độ</th>
+    <th width="50%">Tiến độ tác vụ &amp; Quota trong Overview</th>
   </tr>
   <tr>
     <td>
-      <img src="docs/images/card-composer.png" alt="上下文窗口、速度趋势与双环额度" width="100%" />
-      <p>在输入框旁查看上下文拆解、近期吞吐折线图、同心双环 5 小时与周限额，外框可选显示剩余额度光环。</p>
+      <img src="docs/images/card-composer.png" alt="Context window và thống kê tốc độ" width="100%" />
+      <p>Xem mức dùng Context, tỷ lệ tái sử dụng Cache và tốc độ sinh token ngay cạnh bộ chọn model, kèm tùy chọn vòng Quota bao quanh khung nhập liệu.</p>
     </td>
     <td>
-      <img src="docs/images/card-overview-panel.png" alt="右侧任务进度、当前额度与子智能体" width="100%" />
-      <p>实时解析步骤清单并展示 3D 粒子球、20 点阵进度条、当前额度与子智能体摘要，支持折叠与窄窗固定。</p>
+      <img src="docs/images/card-overview-panel.png" alt="Tiến độ tác vụ và Quota trong Overview" width="100%" />
+      <p>Theo dõi từng bước thực thi trực tiếp, thời gian mỗi bước và Quota model còn lại ở bảng Overview bên phải; nhấn vào tiêu đề mục để thu gọn.</p>
     </td>
   </tr>
   <tr>
-    <th>用量概览（浅色）</th>
-    <th>用量概览（深色）</th>
-  </tr>
-  <tr>
-    <td>
-      <img src="docs/images/card-dashboard-light.png" alt="用量概览浅色主题" width="100%" />
-      <p>默认按本轮周限额周期统计请求次数、Token、缓存命中率、参考费用、53 周热力图和模型健康状态。</p>
-    </td>
-    <td>
-      <img src="docs/images/card-dashboard-dark.png" alt="用量概览深色主题" width="100%" />
-      <p>随客户端切换浅色和深色主题，对比各模型的 Token 与费用占比、缓存命中率和平均速度。</p>
-    </td>
-  </tr>
-  <tr>
-    <th>请求记录与缓存异常</th>
-    <th>多账号切换与额度（默认关闭）</th>
+    <th>Tổng quan sử dụng (Giao diện Sáng)</th>
+    <th>Tổng quan sử dụng (Giao diện Tối)</th>
   </tr>
   <tr>
     <td>
-      <img src="docs/images/card-requests.png" alt="请求记录与缓存异常" width="100%" />
-      <p>按账号、设备、模型、会话和状态筛选单次请求，标出短间隔异常掉缓存和上下文压缩记录。</p>
+      <img src="docs/images/card-dashboard-light.png" alt="Tổng quan sử dụng ở giao diện sáng" width="100%" />
+      <p>Mặc định hiển thị theo chu kỳ Quota tuần hiện tại, gồm số request, Token, tỷ lệ cache hit, chi phí ước tính, biểu đồ nhiệt 53 tuần và tình trạng từng model.</p>
     </td>
     <td>
-      <img src="docs/images/card-accounts.png" alt="多账号切换与额度管理" width="100%" />
-      <p>通过系统凭据管理器本地保存和切换多个 Google 账号，集中查看 5 小时和周限额。</p>
+      <img src="docs/images/card-dashboard-dark.png" alt="Tổng quan sử dụng ở giao diện tối" width="100%" />
+      <p>Tự động đồng bộ giao diện sáng/tối của ứng dụng, so sánh tỷ trọng Token, chi phí, tỷ lệ cache hit và tốc độ giữa các model.</p>
     </td>
   </tr>
   <tr>
-    <th>分层设置与 12 种语言</th>
-    <th>免 TUN 独立代理与自动检测（默认关闭）</th>
+    <th>Danh sách Request &amp; Bất thường Cache</th>
+    <th>Đa tài khoản &amp; Quản lý Quota (Mặc định tắt)</th>
   </tr>
   <tr>
     <td>
-      <img src="docs/images/card-settings.png" alt="分层设置与多语言外观" width="100%" />
-      <p>按 6 个分类整理设置并支持跨组搜索，提供 12 种界面语言、本地字体字重、紧凑排版与用户气泡着色。</p>
+      <img src="docs/images/card-requests.png" alt="Danh sách request và cảnh báo bất thường cache" width="100%" />
+      <p>Lọc request theo tài khoản, model, hội thoại và trạng thái; gắn cờ các lần rớt Cache bất thường trong khoảng thời gian ngắn (bỏ qua cold start và compaction).</p>
     </td>
     <td>
-      <img src="docs/images/card-proxy.png" alt="免 TUN 独立代理与自动检测" width="100%" />
-      <p>单独为 Antigravity 配置 HTTP 或 SOCKS5 代理，内置一键自动检测、连通性测试、强制 HTTP/1.1 与应用内更新。</p>
+      <img src="docs/images/card-accounts.png" alt="Chuyển đổi nhiều tài khoản và quản lý Quota" width="100%" />
+      <p>Lưu và chuyển đổi nhiều tài khoản Google cục bộ qua kho khóa bảo mật của hệ điều hành, xem Quota 5 giờ và theo tuần tại một nơi.</p>
     </td>
   </tr>
   <tr>
-    <th colspan="2">思维过程翻译与输入框意图预测（Beta，默认关闭）</th>
+    <th>Cài đặt Ngôn ngữ &amp; Hiển thị</th>
+    <th>Proxy không cần TUN (Mặc định tắt)</th>
   </tr>
   <tr>
-    <td colspan="2">
-      <img src="docs/images/card-ai-assist.png" alt="思维过程双语翻译与输入框意图预测" width="100%" />
-      <p>支持将思考块翻译为当前界面语言（内置免费翻译或自定义 AI 模型，保留代码块与标识符）；空闲空输入框按需显示下一步续写提示，按 Tab 填入。</p>
+    <td>
+      <img src="docs/images/card-settings.png" alt="Cài đặt ngôn ngữ và hiển thị" width="100%" />
+      <p>Hỗ trợ 10 ngôn ngữ giao diện, chia 5 danh mục có tìm kiếm trực tiếp, bật/tắt bố cục gọn, tô màu tin nhắn, đơn vị Token và tiền tệ hiển thị.</p>
+    </td>
+    <td>
+      <img src="docs/images/card-proxy.png" alt="Cài đặt Proxy riêng không cần TUN" width="100%" />
+      <p>Định tuyến riêng Antigravity qua HTTP hoặc SOCKS5 kèm kiểm tra kết nối tích hợp, ép HTTP/1.1 và xác minh cập nhật trong ứng dụng.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 主要功能
+<a id="tinh-nang"></a>
+## Tính năng
 
-- **12 种界面语言**：支持简/繁中文、英、法、日、韩、德、西、俄、越、巴西葡语与土耳其语，翻译侧栏、菜单、权限弹窗、设置页与 Swarm 面板，不改动聊天正文和代码块，支持 `custom-i18n.json` 自定义词典热重载。
-- **上下文、速度与双环额度**：在输入框旁查看上下文占用（含分类拆解、本步缓存复用、压缩次数与 Orchestrator 分模型进度）、速度码表（含近期吞吐折线图、首字延迟与会话参考费用）以及可选的 `5 小时 + 周限额` 同心双环指示器；支持静谧灰与仅图标样式。
-- **本地用量看板与多设备同步**：左侧栏新增 `Powertools` 页面（支持标题栏快捷浮窗直接打开），合并桌面端与 `agy` CLI 用量，包含 53 周热力图、压缩请求计价、短间隔缓存异常标红、报错复制、美元/人民币实时汇率与 `万/亿` 单位；可选通过共享目录或 SSH 汇总多设备统计（不同步聊天正文）。
-- **紧凑排版、阶段汇报与全文检索**：保留客户端字号，收紧行高与间距；Agent 调工具时简短汇报进度，完成后自动折进顶部用时栏；增强原生放大镜搜索，同步检索历史对话正文、代码块与终端命令并跳转对应轮次。
-- **会话分支、原位编辑与输入效率**：可从任意历史回答或菜单无损分支出新会话（支持含子智能体的会话）；点击已发消息直接在原位用原生输入框修改重发；支持粘贴长文本自动转 `.txt` 附件（默认关闭）、拖入超过 20 MB 文件自动转原生引用、拖拽文件夹创建项目，以及文件右键「打开方式 >」（含 `#L:C` 行号跳转）。
-- **右侧概览增强与未读提醒**：右侧概览实时解析原生步骤清单，展示 3D 粒子球、20 点阵进度条、可折叠账号额度与单行子智能体统计，支持窄窗口固定图钉；后台对话完成时在窗口标题显示未读计数。
-- **多账号切换与免 TUN 代理（均默认关闭）**：基于 Windows 凭据管理器、macOS 钥匙串或 Linux Secret Service 本地隔离并切换多个 Google 账号（支持耗尽自动切号）；独立代理无需全局 TUN，内置一键自动检测、连通性测试与强制 HTTP/1.1。
-- **SSH 远程与 WSL2 支持**：桌面端连 `SSH` 远端窗口时直接读取远端会话与用量统计，不需要在服务器装插件；Windows + WSL2 模式下自动处理跨系统 CDP 连接（兼容 NAT 和 Mirrored）、凭据隔离与重启。
-- **实验性 AI 高级功能（默认关闭）**：在设置页「高级功能」中提供**子智能体 (Powertools)**（通过官方 MCP 将本地代码库任务委派给本机 OpenAI Codex 或自定义供应商模型，支持停靠侧栏与全屏工作区、上下文圆环与速度统计及四协议原生联网搜索）、思维过程翻译（内置免登录免费翻译或自定义 AI 模型、双语对照、可选同步翻译步骤摘要）、输入框 `Tab` 意图预测，以及兼容 OpenAI / OpenAI Responses / Anthropic / Gemini 四协议的自定义供应商管理。
-
----
-
-## 没什么用的功能（但很帅）
-
-<p align="center">
-  <img src="docs/images/card-border-beam.webp" alt="工作时输入框流光预览" width="100%" />
-</p>
-
-<p align="center">
-  <img src="docs/images/card-sidebar-beam.webp" alt="侧栏运行中会话流光预览" width="100%" />
-</p>
-
-- **工作时输入框流光（默认关闭）**：灵感来自 [border-beam-ios](https://github.com/ismnoiet/border-beam-ios)，基于圆角矩形 SDF 的轻量 WebGL 着色器。Agent 工作时沿输入框边框匀速旋转，结束后淡出停止渲染（空闲零占用）；内置 `Gemini`、`极光`、`炫彩`、`霓虹`、`主题色`、`额度色` 6 套配色与 `0.25x - 2.0x` 速度滑条。
-- **侧栏运行中会话流光（默认关闭）**：围绕侧栏正在运行的会话显示流光提示，提供「底部扫光」、「内发光脉冲」和「外光晕脉冲」3 种动效，等待操作确认时自动切换为琥珀色，同样支持独立配色、无级调速与试用预览。
+- **Giao diện đa ngôn ngữ (10 ngôn ngữ)**: Việt hóa (và 9 ngôn ngữ khác) cho các bảng Powertools, menu thường dùng của Antigravity, hộp thoại cấp quyền, cài đặt và iframe Swarm, giữ nguyên nội dung chat và khối code.
+- **Đo lường Context và tốc độ**: Thêm vòng tròn sử dụng Context (kèm tỷ lệ tái sử dụng Cache, số lần nén và thanh planner/executor của Orchestrator) cùng đồng hồ tốc độ (`tok/s`, TTFT, thời gian model vs tool, chi phí phiên ước tính) ngay cạnh khung nhập, bao gồm cả thống kê Subagent.
+- **Dashboard sử dụng và log Request cục bộ**: Thêm trang `Powertools` ở thanh bên kết hợp dữ liệu Desktop và `agy` CLI, gồm tổng quan sử dụng (biểu đồ nhiệt 53 tuần, biểu đồ tròn Token/chi phí, bảng model), nhật ký từng request, cờ bất thường Cache, nút copy lỗi 1 chạm, ước tính Quota, làm mới bảng giá API chính thức, tùy chọn đơn vị Token (`K / M / B` hoặc `Wan / Yi`) và tiền tệ hiển thị (`USD $` / `CNY ¥` tự động đồng bộ tỷ giá ngầm).
+- **Bố cục gọn và cập nhật theo giai đoạn**: Giữ nguyên cỡ chữ của ứng dụng trong khi tinh chỉnh giãn dòng và khoảng cách khối; hiển thị tiến độ ngắn gọn trong lượt chạy nhiều bước và tự gập vào tiêu đề thời gian xử lý khi hoàn tất.
+- **Phân nhánh hội thoại và sửa tin nhắn tại chỗ**: Tạo nhánh (fork) hội thoại mới từ bất kỳ phản hồi hoặc menu hội thoại nào với đầy đủ lịch sử (kể cả hội thoại có Subagent), hoặc sửa trực tiếp tin nhắn đã gửi ngay trên khung nhập nguyên bản của Antigravity.
+- **Chuyển đổi nhiều tài khoản (mặc định tắt)**: Dùng Windows Credential Manager, macOS Keychain hoặc Linux Secret Service để cô lập nhiều tài khoản Google không lưu token văn bản thuần; theo dõi Quota 5 giờ / tuần ở thanh bên và tùy chọn tự chuyển khi cạn Quota.
+- **Proxy riêng cho ứng dụng không cần TUN (mặc định tắt)**: Tiêm cờ Proxy và biến môi trường chỉ cho Antigravity khi khởi động lại, hỗ trợ kiểm tra HTTP CONNECT / SOCKS5, nhắc khi cold-start và tùy chọn `GODEBUG=http2client=0` để giảm lỗi ngắt `EOF`.
+- **Hỗ trợ SSH Remote và WSL2**: Đọc dữ liệu phiên từ xa, Subagent và thống kê trên cửa sổ `SSH` qua OpenSSH cục bộ mà không cần cài gì lên server; hỗ trợ Antigravity trên Windows kết hợp WSL2 ở cả chế độ mạng NAT và Mirrored, lưu trữ thông tin đăng nhập lai và ủy quyền khởi động lại.
+- **Menu chuột phải cho tệp và tiện ích nhỏ**: Chuột phải vào liên kết tệp hoặc cây Files để đính kèm vào chat, mở, mở thư mục chứa, sao chép tệp hoặc đường dẫn (kể cả đường dẫn NAS / SMB LAN trên Windows); bổ sung các mục thu gọn Tiến độ tác vụ & Quota trong Overview, bộ đếm chưa đọc trên thanh tiêu đề, vòng Quota và tô màu tin nhắn người dùng.
 
 ---
 
-## 安装与卸载
+## Tính năng vui (Nhưng đẹp mắt)
 
-> 环境要求：先安装并启动过一次 Antigravity。优先使用本机 Node.js `>= 22.13`，没有时自动使用客户端自带的 `agy-node`，无需 `npm install` 或管理员权限。
+<p align="center">
+  <img src="docs/images/card-border-beam.webp" alt="Hiệu ứng viền sáng khung nhập khi đang xử lý" width="100%" />
+</p>
 
-### 方式一：发给 Agent 自动安装（推荐）
+- **Viền sáng chuyển động khi đang xử lý (mặc định tắt)**: Lấy cảm hứng từ [border-beam-ios](https://github.com/ismnoiet/border-beam-ios), dùng shader WebGL SDF bo góc nhẹ. Tạo vệt sáng mượt chạy đều quanh khung nhập liệu khi agent đang làm việc và mờ dần về 0% tải CPU/GPU khi lượt chạy kết thúc. Chuyển mượt với vòng sáng Quota khi bật cả hai, kèm 6 bảng màu (`Gemini`, `Aurora`, `Colorful`, `Neon`, `Accent`, `Quota`) và nút **Thử xem trước** trong Cài đặt.
 
-把下面这段话直接发给 Antigravity 或其他可执行本地命令的 Agent：
+---
 
-> 请帮我安装 Agy Powertools：https://github.com/WhiteBr1ck/agy-powertools 。先阅读 README 和 docs/INSTALL_AGENT.md，使用项目提供的统一安装器，优先使用已有 Node.js 或 Antigravity 自带运行环境。保留其他插件、账户设置和聊天记录，不要强制退出当前客户端。安装后核对版本并告诉我结果；需要重启时最后提醒我。
+<a id="cai-dat"></a>
+## Cài đặt
 
-详细步骤见 [Agent 安装指南](docs/INSTALL_AGENT.md)。
+> Yêu cầu: Đã cài và mở Antigravity ít nhất một lần. Sử dụng Node.js cục bộ `>= 22.13` hoặc tự động dùng `agy-node` đi kèm Antigravity. Không cần `npm install` hay quyền quản trị viên.
 
-### 方式二：命令行安装
+### Cách 1: Nhờ Agent cài giúp (khuyến nghị)
 
-从 [Releases](https://github.com/WhiteBr1ck/agy-powertools/releases) 下载最新 ZIP 解压（或克隆本仓库），在项目目录运行：
+Gửi prompt sau cho Antigravity hoặc một coding agent cục bộ khác:
+
+> Please install Agy Powertools from https://github.com/WhiteBr1ck/agy-powertools . Read README_EN.md and docs/INSTALL_AGENT.md first, and run the unified installer provided by the project using local Node.js or Antigravity's bundled runtime. Keep all other plugins, account settings, and chat history intact, and do not force-close the running client. Verify the installed version afterward and remind me if a client restart is needed.
+
+Xem thêm chi tiết tại [Hướng dẫn cài đặt cho Agent](docs/INSTALL_AGENT.md).
+
+### Cách 2: Cài qua dòng lệnh
+
+Tải và giải nén bản ZIP mới nhất từ [Releases](https://github.com/WhiteBr1ck/agy-powertools/releases) (hoặc clone repository này), sau đó chạy:
 
 ```powershell
 # Windows (PowerShell)
@@ -158,151 +149,199 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 sh ./install.sh
 ```
 
-覆盖安装会保留已有设置，不会强制关闭客户端。完成当前任务后重启 Antigravity，左侧栏出现 **Powertools** 即可使用。macOS 正常打开原版 Antigravity 时若未检测到调试端口，插件会自动带参数重启一次生效（亦可在设置页生成 `~/Applications` 一次直启图标或改为手动重启）。
+Cài đặt lại vẫn giữ nguyên các thiết lập đã lưu và không tự đóng ép Antigravity đang chạy. Sau khi xong tác vụ hiện tại, hãy khởi động lại Antigravity; mục **Powertools** sẽ xuất hiện ở thanh bên trái. Trên macOS, mặc định plugin không tạo bản sao `.app` thừa (khi mở `Antigravity.app` gốc mà chưa có cờ debug, plugin tự động khởi chạy lại một lần kèm cờ debug); nếu muốn mở một bước từ Spotlight hoặc Launchpad, bạn có thể tùy chọn tạo ứng dụng khởi chạy nhẹ `~/Applications/Antigravity (Powertools).app` ngay trong **Cài đặt -> Hệ thống -> Khởi chạy macOS**.
 
-### 更新与卸载
+### Cập nhật và gỡ bỏ
 
-- **应用内更新**：打开 **Powertools -> 设置 -> 关于 -> 检查更新**，点击 **立即更新** 完成 SHA-256 校验与替换，启动失败会自动回滚旧版。
-- **卸载**：运行 `powershell -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1`（Windows）或 `sh ./uninstall.sh`（macOS / Linux / WSL2）。末尾加 `--keep-settings` 可保留个人配置。卸载不会影响原有聊天记录、账号和其他插件。
+- **Cập nhật trong ứng dụng**: Vào **Powertools -> Cài đặt -> Giới thiệu -> Kiểm tra cập nhật** rồi nhấn **Cài đặt cập nhật**. Gói tải về được kiểm tra SHA-256 và tự động khôi phục (rollback) nếu khởi động lỗi.
+- **Gỡ cài đặt**: Chạy `powershell -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1` (Windows) hoặc `sh ./uninstall.sh` (macOS / Linux / WSL2). Thêm `--keep-settings` nếu muốn giữ lại tùy chọn đã lưu. Lịch sử chat, tài khoản và các plugin khác hoàn toàn không bị ảnh hưởng.
 
 ---
 
-## 配置说明
+<a id="cau-hinh"></a>
+## Cấu hình
 
-所有选项都在 **Powertools -> 设置** 的 6 个分类页签中实时生效并支持跨组搜索（底部支持配置导出、导入与恢复默认）。
+Mọi thiết lập áp dụng trực tiếp trong **Powertools -> Cài đặt** (được phân thành 5 danh mục kèm thanh tìm kiếm trực tiếp và xuất/nhập JSON) và tự động lưu (**Khôi phục mặc định** nằm trong mục **Hệ thống -> Sao lưu & đặt lại cài đặt**).
 
 <details>
-<summary><strong>展开查看全部设置项、环境变量与数据目录</strong></summary>
+<summary><strong>Mở rộng toàn bộ danh sách cài đặt, biến môi trường và đường dẫn</strong></summary>
 
-### 常规与外观
+### Chung & Hiển thị
 
-| 配置项 | 默认值 | 说明 |
+| Thiết lập | Mặc định | Mô tả |
 | --- | --- | --- |
-| 启用 Powertools | 开启 | 插件总开关；关闭后暂停所有界面增强，保留已保存设置 |
-| 语言 | 跟随系统 | 支持 12 种界面语言（简/繁中、英、法、日、韩、德、西、俄、越、葡、土） |
-| 本地字体与字重 | 跟随客户端 | 按本地名或字体族搜索并设置界面与代码字体及字重，内置终端保持默认 |
-| 紧凑排版 | 开启 | 收紧行高至 `1.4`、段落间距与工具行高，字号跟随客户端设置 |
-| 用户消息气泡着色 | 关闭 | 为用户消息添加底色和细边框，支持强调色、5 套预设、自定义颜色与 `10%-100%` 混合强度 |
-| 标题栏快捷概览 | 关闭 | 在窗口右上角标题栏显示 Powertools 快捷浮窗入口，无需离开当前会话 |
+| Bật Powertools | Bật | Công tắc tổng; tạm dừng mọi mở rộng giao diện mà vẫn giữ cấu hình đã lưu |
+| Ngôn ngữ | `简体中文` | Chọn một trong 10 ngôn ngữ giao diện (bao gồm `Tiếng Việt`) |
+| Phông chữ và độ đậm cục bộ | Mặc định app | Tìm theo tên bản địa hoặc họ font để áp dụng; chỉnh độ đậm riêng; đặt lại để về mặc định; Terminal vẫn dùng font riêng |
+| Bố cục gọn | Bật | Giảm chiều cao dòng (`1.4`) và khoảng cách khối/tool trong khi giữ nguyên cỡ chữ |
+| Tô màu bong bóng tin nhắn người dùng | Tắt | Thêm nền màu và viền cho tin nhắn người dùng (Accent, 5 mẫu màu, màu tùy chỉnh và thanh trượt độ đậm 10%-100%) |
+| Luôn hiện thanh điều hướng hội thoại | Bật | Giữ thanh nhảy giữa các lượt trong hội thoại nhiều lượt luôn hiển thị |
+| Giữ mở Overview khi chuyển hội thoại | Bật | Lưu trạng thái mở/đóng bảng Overview bên phải khi chuyển đổi chat |
+| Số hội thoại mỗi dự án | `Mặc định (6)` | Điều chỉnh số chat hiển thị mỗi dự án ở thanh bên (`Mặc định (6)`, `1-10`, hoặc `Hiện tất cả`) |
+| Kéo thả thư mục vào thanh bên | Bật | Tạo hoặc mở dự án bằng cách kéo thả thư mục cục bộ vào thanh bên (có tùy chọn con tự động ghim) |
+| Viền sáng cho hội thoại đang chạy ở thanh bên | Tắt | Hiển thị viền sáng quanh khung hội thoại đang chạy với 3 kiểu (**Quét đáy**, **Xung sáng bên trong**, **Hào quang bên ngoài**), hỗ trợ ẩn vòng xoay 4 chấm gốc, chọn màu và cảnh báo hổ phách khi chờ xác nhận |
+| Nhóm hội thoại đang chạy ở thanh bên | Tắt | Ghim mục Đang chạy thu gọn được ở đầu thanh bên hiển thị tất cả chat, dự án, Subagent đang hoạt động và cảnh báo chờ xác nhận |
+| Huy hiệu chưa đọc trên thanh tiêu đề | Bật | Hiện số `(N)` chưa đọc trên tiêu đề cửa sổ/thanh tác vụ khi chat chạy nền hoàn tất |
 
-### 动效与侧栏
+### Thống kê & Tiến độ
 
-| 配置项 | 默认值 | 说明 |
+| Thiết lập | Mặc định | Mô tả |
 | --- | --- | --- |
-| 工作时输入框流光 | 关闭 | Agent 工作时沿输入框边框旋转流光，支持 6 套配色、`0.25x - 2.0x` 调速与试用预览 |
-| 输入框额度光环 | 关闭 | 沿输入框外框显示当前模型剩余额度，可选额度周期与语义彩色/静谧单色 |
-| 侧栏运行中会话流光 | 关闭 | 运行中侧栏会话显示扫光或内外脉冲光效（等待确认切琥珀色），支持调速与隐藏原生四圆点 |
-| 侧栏进行中会话监控分组 | 关闭 | 在侧栏顶部集中置顶显示运行中会话、子任务与等待确认提醒，空闲自动隐藏 |
-| 项目默认显示会话数 | `默认 (6)` | 控制侧栏每个项目默认展示条数（`默认 (6)` / `1-10` / `全部展开`） |
-| 任务栏未读提醒 | 开启 | 后台对话完成时在窗口与任务栏标题前显示 `(N)` 未读数，切回后消除 |
-| 始终显示会话目录 / 保持概览 | 开启 | 多轮对话左侧常驻轮次目录，切换会话时保留右侧概览展开状态 |
-| 窄窗口固定概览面板 | 关闭 | 窗口缩窄时保持右侧概览侧停不收起，也可通过概览标题栏图钉切换 |
+| Đơn vị Token | `K / M / B (Quốc tế)` | Chọn đơn vị rút gọn quốc tế `K / M / B` (tự chuyển lên `B` từ 1 tỷ) hoặc `Wan / Yi` tiếng Trung |
+| Đơn vị tiền tệ hiển thị | `USD ($)` | Chuyển đổi hiển thị chi phí ước tính giữa `USD ($)` và `CNY (¥)` với tỷ giá tự động cập nhật ngầm trên toàn bộ Tổng quan, Bảng giá và thống kê |
+| Vòng tròn Context | Bật | Hiển thị vòng mức dùng Context, chi tiết tái sử dụng Cache và thanh theo từng model của Orchestrator |
+| Tốc độ & thống kê | Bật | Hiển thị đồng hồ tốc độ và mở chi tiết thống kê phiên kèm chi phí ước tính |
+| Tiến độ tác vụ | Bật | Mục thu gọn trong Overview hiển thị danh sách kiểm tra, giai đoạn hiện tại và thời lượng từng bước |
+| Hiện Quota trong Overview | Tắt | Mục thu gọn trong Overview hiển thị Quota 5 giờ và hàng tuần còn lại |
+| Mở nhanh Overview ở thanh tiêu đề | Tắt | Thêm nút Powertools ở góc trên bên phải để mở popover 6 tab ngay trên hội thoại hiện tại |
+| Vòng sáng Quota quanh khung nhập | Tắt | Vẽ vòng Quota còn lại theo chiều kim đồng hồ quanh khung nhập (xanh ngọc, hổ phách hoặc đỏ), kèm tùy chọn chu kỳ (`Tự động`, `Tuần`, `5 giờ`) |
+| Viền sáng chuyển động khi đang xử lý | Tắt | Chạy hiệu ứng viền sáng mượt quanh khung nhập khi đang xử lý (0% tải khi nghỉ), chuyển mượt với vòng sáng Quota, có 6 bảng màu & Xem trước |
+| Context & thống kê Subagent | Bật | Hiển thị model, mức dùng Context, Token, tỷ lệ cache hit, tốc độ và chi phí cho từng Subagent |
+| Thời lượng lượt chạy / Mở rộng tool | Bật | Hiển thị tổng thời gian ở lượt đã xong và nhấn để mở rộng chi tiết tool |
+| Thống kê cuối mỗi lượt trả lời | Tắt | Hiện model, tỷ lệ cache hit, Token vào/ra và chi phí ước tính ở chân phản hồi, rê chuột để xem chi tiết |
 
-### 统计与增强
+### Tính năng mở rộng, Tài khoản, Proxy & Hệ thống
 
-| 配置项 | 默认值 | 说明 |
+| Thiết lập | Mặc định | Mô tả |
 | --- | --- | --- |
-| 费用口径 / 计数单位 / 显示币种 | 标准价 / `K/M/B` / `USD` | 切换标准价或首发优惠、国际或中文 `万/亿` 单位，以及美元/人民币（自动拉取实时汇率） |
-| 上下文圆环 / 速度与统计 | 开启 | 输入框旁显示上下文拆解圆环与速度码表（含近期吞吐折线图），支持静谧灰与仅图标模式 |
-| 输入框额度指示器 | 关闭 | 在上下文圆环旁显示当前模型额度，支持 `自动`、`5 小时`、`周限额` 或 `5 小时 + 周限额` 同心双环 |
-| 任务进度 / 概览显示账号额度 | 开启 / 关闭 | 右侧概览显示 3D 粒子球、点阵进度条、步骤清单与可折叠账号额度 |
-| 子智能体统计 / 每轮用时 / 底栏统计 | 开启 / 开启 / 关闭 | 展示子智能体用量、已完成回复顶部用时（点击展开工具）及底部单轮统计 |
-| 阶段汇报 / 并行检索与读取 | 开启 / 关闭 | 工作时汇报进展并在完成后折叠；可选引导模型同轮合并搜索和读取文件 |
-| 原生搜索支持全文检索 | 开启 | 在顶部原生搜索弹窗中同步检索对话正文、代码块与终端命令并跳转轮次 |
-| 分支 / 编辑 / 文件右键 / SSH 粘贴 | 开启 | 原生分支、原位消息编辑、右键「打开方式 >」（含行号）与粘贴 `ssh` 命令解析 |
-| 粘贴长文本自动转为附件 | 关闭 | 粘贴超过设定阈值（`1K-8K` 字符）的纯文本时自动转为会话私有 `.txt` 附件 |
-| 拖拽文件夹到侧边栏创建项目 | 开启 | 拖入本地文件夹直接创建或打开项目，可选自动置顶 |
+| Cập nhật tiến độ theo giai đoạn | Bật | Báo cáo tiến độ ngắn trong lượt chạy tool nhiều bước và gập lại khi xong |
+| Tìm kiếm & đọc song song | Tắt | Hướng dẫn agent gộp nhiều thao tác tìm kiếm và đọc tệp trong một lượt |
+| Tìm kiếm toàn văn trong hộp thoại gốc | Bật | Mở rộng modal tìm kiếm hội thoại gốc để tìm nội dung tin nhắn, khối code, lệnh và nhảy thẳng tới lượt khớp |
+| Phân nhánh / Sửa tin nhắn / Menu tệp | Bật | Phân nhánh hội thoại nguyên bản, sửa tin nhắn tại chỗ và menu chuột phải cho tệp (kèm Mở bằng... và nhảy tới `#L:C`) |
+| Nhận diện lệnh SSH khi dán | Bật | Tự trích xuất `user@host:port` khi dán `ssh -p PORT user@host` vào ô SSH Host (tự loại bỏ mật khẩu đi kèm) |
+| Bật chuyển đổi nhiều tài khoản | Tắt | Cần chủ động bật kèm cảnh báo rủi ro; bộ chuyển ở thanh bên, dạng danh sách/thẻ, xem 5H/tuần và tự chuyển tài khoản |
+| Proxy cho ứng dụng (không cần TUN) | Tắt | Nhập giao thức/host/port, kiểm tra kết nối, nhắc khi cold-start và ép HTTP/1.1 |
+| Khởi chạy trực tiếp macOS | Tắt | Chỉ hiện trên macOS: tạo/hiển thị trong Finder/xóa `~/Applications/Antigravity (Powertools).app` và sao chép lệnh khởi chạy |
+| Mục tiêu Context (Thử nghiệm) | `Mặc định` | Chọn `Mặc định`, `256K`, `500K` hoặc `1M` (`Mặc định` giữ nguyên thiết lập gốc) |
 
-### 账号与网络
+### Biến môi trường & đường dẫn
 
-| 配置项 | 默认值 | 说明 |
-| --- | --- | --- |
-| 启用多账号切换 | 关闭 | 需确认风险提示；含侧栏切换器、列表/卡片视图与额度耗尽自动切号 |
-| 启用独立代理（免 TUN） | 关闭 | 支持 HTTP / SOCKS5 / HTTPS、一键自动检测本机代理、连通性测试与强制 HTTP/1.1 |
-
-### 系统与维护
-
-| 配置项 | 默认值 | 说明 |
-| --- | --- | --- |
-| macOS 冷启动自动重启 / 直启图标 | 开启 / 按需 | 无调试端口冷启动时自动带参重启一次，或按需生成 `~/Applications` 直启图标 |
-| 上下文目标（实验性） | `默认` | 可选 `默认`、`256K`、`500K`、`1M`；`默认` 不改动客户端原生设置 |
-| 多设备用量同步 | 关闭 | 通过共享目录或 SSH 汇总多设备用量统计（不同步聊天内容），支持隐私脱敏导出 |
-| 配置迁移与重置 | - | 支持导入/导出 JSON 个人设置（不含代理凭据与账号密钥）及恢复默认 |
-
-### 高级功能（Beta）
-
-| 配置项 | 默认值 | 说明 |
-| --- | --- | --- |
-| 思维过程翻译 | 关闭 | 翻译思考过程折叠块，支持内置免费翻译或自定义 AI 模型、仅译文/双语对照及同步翻译步骤摘要 |
-| 输入框意图预测 | 关闭 | 空闲且主输入框为空时在行内显示下一步续写提示，按 `Tab` 填入（需配置自定义 AI 模型） |
-| 子智能体 (Powertools) | 关闭 | 通过官方 MCP 将本地代码库任务委派给本机 OpenAI Codex（动态读取模型与推理强度）或自定义供应商模型，支持停靠侧栏、原生标签页与全屏工作区 |
-| 自定义供应商与模型分配 | - | 支持 OpenAI / OpenAI Responses / Anthropic / Gemini 四协议配置，分别指定翻译、预测与子智能体模型 |
-
-### 环境变量与文件路径
-
-| 名称 / 路径 | 说明 |
+| Tên / Đường dẫn | Mô tả |
 | --- | --- |
-| `ANTIGRAVITY_USER_DATA_DIR` | 使用独立客户端配置目录时指定自定义用户数据目录 |
-| `ANTIGRAVITY_CLI_DATA_DIR` | 自定义 `agy` CLI 数据目录路径（默认自动合并 `~/.gemini/antigravity-cli`） |
-| `ANTIGRAVITY_CDP_PORT_FILE` | 显式指定 `DevToolsActivePort` 绝对路径（兼容 `AGY_BROWSER_ACTIVE_PORT_FILE`） |
-| `~/.gemini/config/plugins/agy-powertools/` | 插件程序与运行脚本安装目录 |
-| `~/.gemini/antigravity/plugin_data/agy-powertools/` | 个人设置、账号记录、配额采样与参考单价缓存目录 |
+| `ANTIGRAVITY_USER_DATA_DIR` | Thư mục dữ liệu người dùng Antigravity tùy chỉnh cho profile tách biệt |
+| `ANTIGRAVITY_CLI_DATA_DIR` | Thư mục dữ liệu `agy` CLI tùy chỉnh (mặc định `~/.gemini/antigravity-cli`) |
+| `ANTIGRAVITY_CDP_PORT_FILE` | Đường dẫn chỉ định tới `DevToolsActivePort` (cũng hỗ trợ `AGY_BROWSER_ACTIVE_PORT_FILE`) |
+| `~/.gemini/config/plugins/agy-powertools/` | Thư mục chứa tệp plugin và script thực thi đã cài |
+| `~/.gemini/antigravity/plugin_data/agy-powertools/` | Dữ liệu cài đặt đã lưu, metadata tài khoản, mẫu Quota và bộ nhớ đệm bảng giá |
 
 </details>
 
 ---
 
-## 更新日志
+<a id="lich-su-phien-ban"></a>
+## Lịch sử phiên bản
 
 ### v2.18.0
-- **子智能体 (Powertools)（Beta，默认关闭）**：通过官方 MCP（`agy-powertools_external`）与渐进式 Skill 将本地代码库读写、测试与审查委派给本机 OpenAI Codex（自动探测独立 `codex` CLI 与 Windows Store / macOS `Codex Desktop` 内置二进制，按原始大小写动态拉取模型目录与单模型推理强度）或四协议自定义供应商模型；零 `PreInvocation` Hook，不增加常规对话额外 Token。
-- **原生停靠侧栏、标签页与全屏工作区**：右侧概览新增 32px 单行 `子智能体 (Powertools)` 列表（带上下文圆环与精确模型名）；点击即可在原生辅助分栏中停靠查看并融入原生标签栏，或展开独立全屏工作区，复用原生 Markdown、折叠块与用户气泡展示思考过程、工具调用、`+X -Y` 文件变更、上下文圆环弹窗、生成速度、底部多轮续聊以及 Codex 终端接管命令复制。
-- **工作区工具引擎与四协议原生联网搜索**：直连供应商子智能体支持行号读取、全局搜索、LCS 精确 diff 统计、单轮只读并行执行，以及 OpenAI / OpenAI Responses / Anthropic / Gemini 四协议原生联网搜索（不支持时自动降级缓存），会话状态按步原子持久化。
+- **Tác nhân phụ (Powertools) (Beta, mặc định tắt)**: Ủy quyền các tác vụ đọc/ghi mã nguồn, chạy kiểm thử và rà soát kho lưu trữ cục bộ qua MCP chính thức (`agy-powertools_external`) cùng Skill nạp dần cho OpenAI Codex cục bộ (tự động phát hiện `codex` CLI độc lập và tệp thực thi tích hợp của `Codex Desktop` trên Windows Store / macOS, tự lấy danh sách mô hình giữ nguyên chữ hoa/thường và mức độ suy luận theo từng mô hình) hoặc các nhà cung cấp tùy chỉnh 4 giao thức, với chi phí hook `PreInvocation` bằng không.
+- **Khung bên gắn cố định gốc, thẻ và không gian làm việc toàn màn hình**: Bổ sung mục `Tác nhân phụ (Powertools)` gọn một dòng `32px` trong Tổng quan kèm vòng tròn ngữ cảnh và nhãn tên mô hình chính xác; nhấp vào sẽ mở khung gắn cố định tích hợp với thanh thẻ gốc của bảng phụ trợ hoặc mở rộng thành không gian làm việc toàn màn hình, tái sử dụng Markdown gốc, khối thu gọn và bong bóng người dùng để hiển thị quá trình suy nghĩ, lệnh gọi công cụ, thay đổi tệp `+X -Y`, cửa sổ nổi ngữ cảnh và tốc độ, nhắn tiếp nhiều lượt cùng lệnh sao chép tiếp quản Codex trên terminal.
+- **Bộ công cụ không gian làm việc Direct-API nâng cấp và tìm kiếm web gốc theo nhà cung cấp**: Tác nhân phụ Direct-API hỗ trợ đọc tệp có số dòng, tìm kiếm glob/grep, thống kê diff chính xác theo dòng bằng LCS, chạy song song các công cụ chỉ đọc trong cùng một lượt, lưu bền vững trạng thái phiên nguyên tử theo từng bước và tìm kiếm web gốc trên OpenAI, OpenAI Responses, Anthropic và Gemini có tự động lưu đệm hạ cấp khi không hỗ trợ.
 
 ### v2.17.3
-- **长文本粘贴转附件（#135）**：默认关闭，在「统计与增强」开启后可设阈值（`1,000`–`8,000` 字符）；粘贴大段日志或代码时自动转为 `.txt` 附件存放在会话私有目录，不写入项目工作区，超限或受限场景自动回退原生粘贴。
-- **多设备用量同步（PR #140，感谢 `@oxibys`）**：默认关闭，在「系统与维护」支持通过共享目录或 SSH 汇总多设备用量与费用统计（不同步聊天内容），概览与请求页新增设备分布圆环和筛选，并提供 `scripts/sync.mjs` CLI。
-- **本机代理自动检测（PR #155，感谢 `@x1han`）**：免 TUN 代理设置新增「自动检测」按钮，点击后异步探测系统代理、环境变量与常见本地端口并验证连通性，切换不同候选主机时自动清空旧认证信息。
+- **Tự động chuyển văn bản dán dài thành tệp đính kèm `.txt` gốc (closes #135)**: Bổ sung công tắc tùy chọn **Tự động đính kèm văn bản dán dài** (tắt mặc định) kèm ngưỡng kích hoạt tùy chỉnh (`1,000` / `2,000` / `4,000` / `8,000` ký tự) trong **Thống kê & Hội thoại -> Tăng cường hội thoại**; khi bật, các đoạn văn bản thuần dài dán vào ô nhập chính hoặc Subagent sẽ tự động chuyển thành tệp đính kèm gốc `pasted-N.txt` chỉ lưu trong thư mục riêng `.user_uploaded/` của từng hội thoại Antigravity (không làm bẩn không gian làm việc hay Git), kèm cơ chế tự động quay về dán gốc khi dung lượng >1 MB, đã có >=5 tệp đính kèm, dán ảnh/tệp hoặc ở cửa sổ SSH bị giới hạn, cùng khôi phục toàn bộ văn bản nếu xảy ra lỗi.
+- **Đồng bộ mức sử dụng đa thiết bị tùy chọn và biểu đồ phân bổ thiết bị ở Tổng quan (gộp và gia cố PR #140, cảm ơn `@oxibys`)**: Bổ sung **Đồng bộ mức sử dụng đa thiết bị** (tắt mặc định) trong **Hệ thống**, hỗ trợ tổng hợp thống kê yêu cầu và chi phí từ nhiều thiết bị qua thư mục chia sẻ hoặc SSH (không bao giờ đồng bộ nội dung trò chuyện), đi kèm biểu đồ vòng **Phân bổ theo thiết bị** và bộ lọc thiết bị ở Tổng quan, nhãn thiết bị cho từng yêu cầu cùng công cụ dòng lệnh [scripts/sync.mjs](scripts/sync.mjs); được gia cố với không I/O và không quét SSH khi tắt, `sync.status` bất đồng bộ không chặn tránh treo SMB/NAS, kiểm duyệt danh sách trắng JSON từ thiết bị khác và bảo vệ đường dẫn, tương thích `retryErrors` cùng nén ngữ cảnh `CHECKPOINT`, ghi tệp nguyên tử qua [atomic-fs.mjs](lib/atomic-fs.mjs) và đồng bộ đủ 12 ngôn ngữ.
+- **Tự động phát hiện proxy cục bộ bất đồng bộ một chạm (viết lại tinh gọn lấy cảm hứng từ PR #155, cảm ơn `@x1han`)**: Bổ sung mô-đun thuần bất đồng bộ gọn nhẹ [proxy-detect.mjs](lib/proxy-detect.mjs), chỉ kích hoạt khi nhấn **Tự động phát hiện** trong **Tài khoản & Proxy -> Proxy mạng**, kiểm tra proxy hệ thống (đường dẫn đầy đủ `reg.exe` trên Windows, `scutil` trên macOS, chế độ thủ công `gsettings` trên Linux, máy chủ WSL2), biến môi trường và 6 cổng proxy phổ biến an toàn (loại trừ máy chủ phát triển `:8080`/`:8888`) với xác minh kết nối TLS+HTTPS thực tế để tránh nhận diện nhầm; bắt buộc xóa sạch `authDraft` mỗi khi chuyển sang ứng viên có `host:port` khác để ngăn rò rỉ thông tin xác thực giữa các proxy, và bản địa hóa đầy đủ 12 ngôn ngữ.
 
 ### v2.17.2
-- **任务进度面板更新（#139）**：实时解析原生 `update_steps` 步骤清单并与 `task.md` 共存，采用 3D 粒子球、20 点阵进度条和原生单色图标；有步骤清单时默认将工具调用收纳至底部点击展开。
-- **统计上下文压缩请求（PR #161，感谢 `@csszyft`）**：将真实上下文压缩请求纳入用量、费用和额度估算，排除预填充对解码速度均值的影响，并在请求表中标注压缩标签。
-- **浮窗与多语言更新（PR #142 / #143 / #149 / #156，#145，感谢 `@brhnshn`、`@Hi-Jiajun`、`@zhangr930103`、`@oxibys`）**：新增土耳其语支持至 12 种语言；速度浮窗新增近期吞吐折线图，上下文浮窗支持分段与图例双向悬停高亮；新增可选步骤与命令摘要翻译、`custom-i18n.json` 热重载与概览时间范围持久化（#160）。
-- **稳定性与安全修复（#141 / #144 / #146 / #150 / #151 / #152 / #157，感谢 `@BlankXP`、`@xiaozixiaobei`）**：修复意图预测异常导致的伴生进程退出和推理模型兼容性；统一全仓原子文件写入与本地辅助页鉴权校验；GitHub API 限流时自动回退 Web Releases；修复代理重启熔断、macOS Helper 误判与侧栏运行流光状态同步。
+- **Sửa lỗi ngoại lệ chưa được xử lý trong dự đoán ý định làm sập tiến trình phụ và nâng cao tương thích với mô hình suy luận (closes #152)**: Sửa lỗi Promise bị từ chối phát sinh từ `.finally()` trong [intent-predictor.mjs](lib/intent-predictor.mjs) khiến tiến trình phụ Node 24 bị sập khi hủy hoặc lỗi HTTP; nâng `maxTokens` từ `70` lên `256`, bỏ qua lưu đệm kết quả rỗng và tự động tách bỏ khối `<think>`/`<thought>`; cho phép lược bỏ `temperature` trong [ai-provider.mjs](lib/ai-provider.mjs) kèm tự động thử lại một lần không có `temperature` khi gặp HTTP 400; đặt nút dịch thủ công của Dịch quá trình suy nghĩ ở đầu các khối suy nghĩ dài để không cần cuộn.
+- **Thiết kế lại bảng Tiến độ tác vụ và phân tích trực tiếp danh sách `update_steps` gốc (closes #139)**: Phân tích `update_steps` từ `PLANNER_RESPONSE` trong [progress.mjs](lib/progress.mjs) (hỗ trợ cả chuỗi JSON lẫn mảng, đủ 5 trạng thái bước, cùng tồn tại theo mốc thời gian mới nhất với `task.md` và duy trì danh sách chưa hoàn tất qua nhiều lượt); [native-panels.js](lib/native-panels.js) giữ nguyên quả cầu hạt 3D tinh gọn không vòng ngoài, bổ sung thanh tiến độ dạng viên thuốc 20 chấm và biểu tượng danh sách đơn sắc theo giao diện gốc (chuyển bước chưa xong đang tạm dừng sang biểu tượng `pause` thay cho vòng xoay đứng yên), đồng thời thu gọn nhật ký công cụ gần đây vào mục bật/tắt `Công cụ N >` ở đáy khi có danh sách bước.
+- **Theo dõi và tính phí cho yêu cầu nén ngữ cảnh `CHECKPOINT` (gộp và gia cố PR #161, cảm ơn `@csszyft`)**: Đưa các yêu cầu nén ngữ cảnh thực (`kind: 'compaction'`) vào tổng mức sử dụng, chi phí ước tính và ước lượng hạn mức trên [database.mjs](lib/database.mjs), [analytics.mjs](lib/analytics.mjs), [dashboard.mjs](lib/dashboard.mjs) và [session-parser.mjs](lib/session-parser.mjs), kèm đối chiếu enum mô hình chuẩn xác, dự phòng tất định theo lượt tạo trước đó, bảo vệ tốc độ giải mã `avgTps` khỏi bị kéo thấp bởi pha nạp trước, giữ đồng bộ chi phí và Token theo từng lượt, gắn nhãn `.pt-compaction-tag` cùng tooltip chi tiết đủ 12 ngôn ngữ.
+- **Gia cố ghi tệp nguyên tử, tăng cường bảo mật và độ ổn định cho cập nhật, proxy và macOS**:
+  - **Ghi tệp nguyên tử bằng tệp tạm duy nhất (closes #144)**: Bổ sung mô-đun dùng chung [atomic-fs.mjs](lib/atomic-fs.mjs) (`${filePath}.${pid}.${uuid}.tmp`, tạo độc quyền `wx`, thử lại đổi tên trên Windows và dọn dẹp trong `finally`) trên toàn bộ 10 điểm ghi cài đặt và bộ nhớ đệm nhằm chấm dứt xung đột `ENOENT` khi nhiều tiến trình phụ chạy đồng thời.
+  - **Xác thực fail-closed cho giao diện phụ trợ cục bộ (closes #146)**: Gia cố [sidecar-ui.mjs](lib/sidecar-ui.mjs) để luôn trả về `401` cho `/api/*` khi thiếu hoặc trống `token` và chuyển sang so sánh hằng thời gian bằng `crypto.timingSafeEqual`.
+  - **Dự phòng sang GitHub Web Releases khi proxy dùng chung bị giới hạn tốc độ (closes #151, gộp PR #153, cảm ơn `@BlankXP`)**: Tự động chuyển từ giới hạn HTTP 403/429 của GitHub API sang kênh GitHub Web Releases được kiểm duyệt nghiêm ngặt (kiểm tra nguồn gốc, chuyển hướng và giới hạn 4 KB cho `.sha256`, có hỗ trợ proxy), giữ lại ghi chú phát hành đã lưu đệm cho cùng phiên bản và bản địa hóa thông báo lỗi `RATE_LIMITED` trên toàn bộ giao diện.
+  - **Sửa lỗi khóa chết bộ ngắt mạch tự động khởi động lại proxy (closes #141)**: Giữ lại `lastProxyAutoRelaunchAt` khi cổng gỡ lỗi sẵn sàng, bổ sung thời hạn tự giải tỏa TTL 30 phút, tự đặt lại khi thay đổi proxy hoặc khởi động lại thủ công và hiển thị cảnh báo bộ ngắt mạch trong Cài đặt.
+  - **Sửa lỗi nhận diện nhầm gói Electron Helper trên macOS (closes #157, gộp và mở rộng PR #158, cảm ơn `@xiaozixiaobei`)**: Lọc bỏ `Antigravity Helper.app` và các gói bên trong `Contents/Frameworks` ở cả `resolveMacSourceApp` lẫn `resolveAntigravityExecutable`.
+- **Hoàn thiện giao diện và mở rộng bản địa hóa 12 ngôn ngữ**:
+  - **Bổ sung bản địa hóa tiếng Thổ Nhĩ Kỳ (`tr`), mở rộng lên 12 ngôn ngữ giao diện (gộp và hoàn thiện PR #142, cảm ơn `@brhnshn`)**: Đạt 100% đối chiếu trên toàn bộ 9 gói ngôn ngữ ngoài, thêm phát hiện dịch tiếng Thổ Nhĩ Kỳ, biên dịch lại [lib/calendar-vendor.js](lib/calendar-vendor.js) có `tr`, bổ sung [docs/README_TR.md](README_TR.md) và cập nhật thanh chuyển ngôn ngữ trên toàn bộ 12 tệp README.
+  - **Dịch nội tuyến tùy chọn cho tóm tắt bước/lệnh và nạp nóng i18n (gộp PR #143, closes #145, gộp PR #156; cảm ơn `@Hi-Jiajun`, `@oxibys`)**: Bổ sung công tắc phụ `betaActivityTranslate` (tắt mặc định) cùng kênh dịch theo lô không tốn tài nguyên khi tắt, bảo vệ thuộc tính bản gốc và giới hạn đồng thời AI; hoàn thiện bản dịch 12 ngôn ngữ cho Subagent, Swarm và thông báo nâng cấp gói; tự động nạp nóng `custom-i18n.json` mỗi 4 giây; và bản địa hóa các nhãn dự phòng tiếng Trung bị mã hóa cứng khi phân nhánh hội thoại.
+  - **Vi tương tác cửa sổ nổi và sửa lỗi trạng thái**: Chọn lọc hai vi tương tác từ `PR #149` (cảm ơn `@zhangr930103`) — biểu đồ đường nhỏ đo thông lượng 14 yêu cầu gần nhất kèm vạch chữ thập khi di chuột trong Thống kê phiên, cùng liên kết làm nổi bật hai chiều giữa phân đoạn/chú giải và thanh chia hai màu cho bộ nhớ đệm đầu vào từng bước trong Chi tiết ngữ cảnh; chuyển thanh tiến độ của cửa sổ nổi **Hạn mức tài khoản** sang thanh thẳng bo góc 6px sắc nét hơn; tự động lưu lại các khoảng thời gian có sẵn vừa chọn ở Tổng quan làm mặc định (closes #160); đồng bộ **Side Question** và Subagent đang chạy vào hiệu ứng viền sáng thanh bên ngay cả sau khi lượt chính đã dừng (closes #150).
 
 ### v2.17.1
-- **输入框双环额度指示器（#136，感谢 `@CryingCamel`）**：额度周期新增 `5 小时 + 周限额` 选项，以同心双环按钮同时展示两项额度。
-- **子智能体行与流光调速（#127 / #132，感谢 `@PIGzyj233`）**：修复嵌套子智能体展开按钮并新增悬停完整标题提示；输入框与侧栏流光新增 `0.25x - 2.0x` 速度滑条。
-- **性能、多语言与 macOS 修复（#122 / #123 / #124 / #126 / #128 / #129，感谢 `@lnb-git`、`@weesrnp`、`@statertly-pixel`）**：新增磁盘增量 DB 事件缓存降低面板扫描耗时；新增巴西葡萄牙语支持至 11 种语言；修复更新缓存过期重试循环、macOS 一次直启异常与冷启动重启掉登录问题。
+- **Chỉ báo hạn mức trong khung nhập hỗ trợ vòng tròn đồng tâm kép hiển thị đồng thời giới hạn 5 giờ và giới hạn tuần (closes #136, tiếp thu ý tưởng PR #137, cảm ơn `@CryingCamel`)**: Bổ sung tùy chọn `5 giờ + Tuần` trong **Cài đặt -> Thống kê & Hội thoại -> Chu kỳ hạn mức**, gộp cả hai hạn mức vào một nút thống nhất với biểu tượng SVG hai vòng đồng tâm `17x17` phong cách Apple (vòng ngoài = giới hạn 5 giờ, vòng trong = giới hạn tuần; hai vòng và cặp số `94% / 77%` tô màu ngữ nghĩa độc lập, nhấn vào mở duy nhất cửa sổ nổi **Hạn mức tài khoản**; tự động rút gọn về một vòng với mô hình một nhóm hạn mức, tương thích đầy đủ chế độ **Xám dịu**, **Chỉ hiện biểu tượng** và giao diện đáp ứng khi thu hẹp).
+- **Sửa lỗi mất nút mở rộng Subagent lồng nhau khi bật thống kê Subagent và bổ sung tooltip hiển thị trọn vẹn tiêu đề khi di chuột (closes #132, tham khảo PR #134, cảm ơn `@PIGzyj233`)**: Giữ nguyên bố cục một dòng gọn gàng (`32px`) cho các hàng Subagent trong bảng Tổng quan, gắn nút proxy mở rộng an toàn với React ngay cùng hàng cho các nút cha lồng nhau (có dự phòng `expand_more` và theo dõi số lượng nút con theo thời gian thực), đồng thời gắn tooltip theo chủ đề của Powertools lên mọi tiêu đề Subagent để hiện đầy đủ tên không bị cắt khi di chuột sang trái.
+- **Bổ sung thanh trượt điều chỉnh tốc độ liên tục cho Viền sáng chuyển động khi đang xử lý và Viền sáng cho hội thoại đang chạy ở thanh bên (closes #127)**: Thêm thanh trượt tốc độ liên tục `0.25x - 2.0x` trong **Hiệu ứng & Thanh bên** cho cả hai hiệu ứng (mặc định `1.0x`, bước nhảy `0.05x`, tương thích xuất và nhập cài đặt), hỗ trợ điều chỉnh mượt thời gian thực không làm đặt lại pha WebGL cùng bản xem trước đồng bộ trong Cài đặt.
+- **Sửa lỗi trình cập nhật tích hợp rơi vào vòng lặp thử lại vô hạn khi có bản phát hành mới thay thế bộ nhớ đệm 12 giờ (closes #124)**: Khi `update.install` phát hiện phiên bản thay đổi, backend trả về siêu dữ liệu có cấu trúc `VERSION_CHANGED` và làm mới `update-check.json` ngay lập tức; trang **Giới thiệu**, thẻ nhắc nổi ở góc dưới phải và Aux Pane tự động đồng bộ sang phiên bản mới nhất, đồng thời bổ sung nút **Kiểm tra lại** khi cài đặt thất bại.
+- **Sửa lỗi trình khởi chạy trực tiếp macOS không phản hồi và tình trạng đăng xuất khi tự động khởi động lại lúc khởi chạy lạnh (closes #126, closes #128, gộp PR #129, cảm ơn `@statertly-pixel`)**:
+  - Lọc bỏ các tệp thực thi Electron Helper (`Antigravity Helper`) khỏi `RECORDED_NODE` / `nodePath` và tự động sửa chữa gói `.app` khởi chạy bị hỏng đã tạo trước đó khi nâng cấp (#126 / PR #129);
+  - Bổ sung thời gian chờ ổn định khi khởi chạy lạnh (`missingPortPolls >= 2`) trước khi tự động khởi động lại trên macOS, đóng gọn tiến trình chính trước và đợi toàn bộ cây tiến trình `.app/Contents/` (bao gồm các Helper trong `Contents/Frameworks/` và `language_server`) thoát hoàn toàn rồi mới khởi chạy lại một phiên bản duy nhất (bỏ cờ `-n` ở `/usr/bin/open` và dọn sạch biến môi trường dư thừa trong `cleanGuiEnv`).
+- **Bộ nhớ đệm sự kiện DB tăng dần lưu bền vững trên đĩa và tăng tốc mạnh RPC bảng điều khiển / hạn mức (gộp và gia cố PR #122, cảm ơn `@lnb-git`)**: Lưu bền vững các mục sự kiện tăng dần theo dấu vân tay `.db/-wal` vào `plugin_data/agy-powertools/db-events-cache.json`, tránh việc `dashboard` và `quota.observe` buộc quét lại toàn bộ SQLite không cần thiết; gia cố thêm kiểm tra tên tệp bộ nhớ đệm bằng biểu thức chính quy, kiểm duyệt và chuẩn hóa lược đồ sự kiện sau giải tuần tự cùng ghi đĩa ngay lập tức khi có `force: true`.
+- **Bổ sung bản địa hóa tiếng Bồ Đào Nha Brazil (`pt-BR`), mở rộng lên 11 ngôn ngữ giao diện (gộp và hoàn thiện PR #123, cảm ơn `@weesrnp`)**: Hoàn tất 100% đối chiếu toàn bộ 724 mục `uiEntries` của `v2.17.1` cho `pt-BR`, tích hợp dịch và phát hiện bỏ qua tiếng Bồ Đào Nha trong [lib/translator.mjs](lib/translator.mjs), biên dịch lại thành phần lịch [lib/calendar-vendor.js](lib/calendar-vendor.js) có `ptBR`, bổ sung [docs/README_PT_BR.md](README_PT_BR.md) và cập nhật `Português (BR)` trên thanh chuyển ngôn ngữ của toàn bộ 11 tệp README.
 
 ### v2.17.0
-- **高级功能分组（Beta，默认关闭）**：新增思维过程翻译（内置免登录免费翻译与自定义 AI 流式翻译、双语对照）、输入框 `Tab` 意图预测，以及兼容 OpenAI / Responses / Anthropic / Gemini 四协议的自定义供应商管理。
-- **底栏静谧指标与额度浮窗（#115 / #116）**：新增静谧灰、仅图标底栏模式与可选输入框额度指示器，点击展开紧凑账号额度浮窗。
-- **窄窗口固定概览与设置体验（#114）**：新增窄窗口固定概览开关与顶栏图钉按钮；快捷浮窗与管理页记住上次打开的页签与设置分类。
+- **Bổ sung nhóm Cài đặt thứ 6 «Nâng cao» (mọi tính năng AI thử nghiệm đều tắt theo mặc định, tải lười theo nhu cầu với 0 byte khi không dùng)**:
+  - **Dịch quá trình suy nghĩ (Beta)**: Tích hợp sẵn **Google Dịch** (Google Translate) không cần đăng nhập (dự phòng 3 tầng `translateHtml` + `gtx` + Microsoft Edge qua kênh proxy riêng của plugin, dùng ngay không cần cấu hình), đồng thời hỗ trợ chuyển sang dịch trực tuyến (streaming) bằng mô hình AI tùy chỉnh. Chỉ áp dụng nghiêm ngặt trong khối suy nghĩ thu gọn, tự động che bảo vệ khối mã, mã nội tuyến, URL và định danh bằng trình giữ chỗ; hỗ trợ «Chỉ hiển thị bản dịch» hoặc «Song ngữ đối chiếu», tự động dịch lười theo khung nhìn hoặc «Nhấn để dịch», chuyển đổi tức thì «Bản gốc / Đã dịch» căn trái cho từng khối, tự động gộp bộ nhớ đệm toàn khối sau khi stream xong để mở lại không cần tải lại, và tự xóa bộ nhớ đệm cục bộ `0600` 7 ngày khi tắt công tắc.
+  - **Dự đoán ý định trong ô nhập liệu (Beta)**: Tự động tạo gợi ý viết tiếp theo nhu cầu khi phản hồi hoàn tất và ô nhập chính đang trống; với hội thoại cũ đang rảnh chỉ kích hoạt khi chủ động nhấp hoặc dùng phím `Tab` để tiêu điểm vào ô nhập trống (duyệt lịch sử ở thanh bên không tốn API). Nếu chờ quá `160ms` sẽ luân phiên hiển thị nhẹ nhàng các thông điệp vui nhộn theo 10 ngôn ngữ ngay trong dòng, rồi thay placeholder gốc bằng chữ mờ xám nhạt kèm nhãn `Tab` tối giản (nhấn `Tab` chỉ chèn nội dung chứ không tự gửi; xóa trắng ô nhập sẽ khôi phục ngay gợi ý trong bộ nhớ của lượt hiện tại; gõ phím, dán, gõ bộ gõ IME hoặc nhấn `Esc` sẽ hủy ngay lập tức và ngắt yêu cầu đang chạy, hoàn toàn không lưu xuống ổ đĩa).
+  - **«Nhà cung cấp tùy chỉnh» đa giao thức và «Chọn model» thống nhất**: Nâng cấp kênh [proxy.mjs](lib/proxy.mjs) hỗ trợ POST, JSON và streaming SSE; quản lý nhiều nhà cung cấp độc lập trong tệp cục bộ `0600` riêng biệt `ai-providers.json` (tách khỏi chức năng xuất và nhập cài đặt). Hộp thoại «Thêm nhà cung cấp» / «Chỉnh sửa nhà cung cấp» tái sử dụng bộ chọn phân đoạn của trang Bảng giá để chuyển đổi 4 giao thức **Tương thích OpenAI**, **OpenAI Responses**, **Tương thích Anthropic**, **Tương thích Gemini**, kèm nút con mắt ẩn/hiện khóa API, lấy danh sách mô hình một chạm có ô lọc và chọn nhiều cùng kiểm tra kết nối; bên dưới thống nhất gán **Mô hình mặc định**, **Mô hình dịch suy nghĩ** và **Mô hình dự đoán ý định**.
+- **Tinh giản chỉ báo thanh nhập liệu và cửa sổ nổi Hạn mức tài khoản thanh tiến độ gợn sóng MD3 Expressive (closes #115, closes #116)**:
+  - Trong **Thống kê & Hội thoại** bổ sung **Kiểu chỉ báo thanh nhập liệu** (`Màu ngữ nghĩa` / `Xám dịu`) và **Chỉ hiện biểu tượng** (ẩn các con số nội tuyến theo phong cách thanh đáy tối giản như Codex, nhấn để mở chi tiết đầy đủ cho cả ô nhập chính lẫn Subagent), cùng tùy chọn màu **Đơn sắc** cho **Vòng sáng Quota quanh khung nhập liệu**.
+  - Thêm **Chỉ báo hạn mức trong khung nhập** tùy chọn (tắt mặc định) kèm bộ chọn **Chu kỳ hạn mức** độc lập (`Tự động (mức thấp hơn)` / `Giới hạn 5 giờ` / `Giới hạn tuần`) theo dõi nhóm hạn mức của mô hình đang dùng; nhấn vào sẽ mở cửa sổ nổi **Hạn mức tài khoản** `268px` thiết kế mới, dùng thanh tiến độ gợn sóng **Material 3 Expressive** (đường hoạt động hình sin, khoảng ngắt 4px, đường nền thẳng và chấm cuối) cùng phân cấp cỡ chữ nhóm rõ ràng.
+- **Ghim bảng Tổng quan trong cửa sổ hẹp (closes #114)**: Thêm tùy chọn **Ghim Tổng quan trong cửa sổ hẹp** (tắt mặc định) trong nhóm đổi tên thành **Hiệu ứng & Thanh bên**, cùng nút đinh ghim đơn sắc ngay trên tiêu đề Tổng quan (nét viền khi chưa ghim, tô đặc khi đã ghim), giúp giữ bảng Tổng quan bên phải cố định khi cửa sổ thu hẹp mà vẫn tôn trọng thao tác thu gọn thủ công.
+- **Đồng bộ và hoàn thiện trải nghiệm Cài đặt cùng Tổng quan nhanh**:
+  - **Tổng quan nhanh trên thanh tiêu đề** và trang quản lý ghi nhớ bền vững thẻ và nhóm Cài đặt truy cập lần cuối qua các lần đóng mở lại hoặc chuyển hội thoại;
+  - Nhóm Cài đặt thứ hai đổi tên thành **Hiệu ứng & Thanh bên**, đồng thời chuẩn hóa các nhóm nút tùy chọn không đều (công cụ, chế độ hiển thị và kích hoạt dịch, kiểu chỉ báo, tông vòng sáng, kiểu dải sáng thanh bên) thành danh sách thả xuống gọn gàng;
+  - Bản địa hóa đầy đủ toàn bộ điều khiển mới và 10 thông điệp chờ tải sang đủ 10 ngôn ngữ giao diện kèm bộ kiểm thử tự động toàn diện.
+
+### v2.16.14
+- **Sửa lỗi hồi quy chuyển đổi tài khoản trên Windows báo `process-list-unavailable` và bỏ qua bước khôi phục thông tin đăng nhập (closes #120)**: Viết lại `listWindowsCredentialWriters()` trong [relaunch-worker.mjs](scripts/relaunch-worker.mjs) để tránh hết thời gian chờ do quét không giới hạn `tasklist /FI USERNAME`, bằng cách chạy trước lệnh toàn phần tốc độ cao `tasklist /FO CSV /NH`, bỏ qua `PID 0` (`System Idle Process`) không khớp, và chỉ truy vấn thu hẹp theo từng cặp `IMAGENAME + USERNAME` trùng khớp (có hỗ trợ thông báo không tìm thấy bản địa hóa) khi còn tiến trình ghi thông tin đăng nhập.
+- **Sửa lỗi khởi động lại kèm Proxy trên WSL2 và vòng lặp sai lệch trạng thái `not-applied` (closes #113)**: Luôn sao chép `relaunch-worker.mjs` sang thư mục `%TEMP%` của Windows cùng `cwd` tương ứng (tránh treo đường dẫn 9P UNC vượt quá timeout ACK 6 giây), chuyển tiếp và kiểm duyệt danh sách cho phép cho `--wsl-distro=<distro>`, đồng thời trong [relaunch-worker.mjs](scripts/relaunch-worker.mjs) truyền một chiều và tự động dọn dẹp các biến môi trường proxy, `AGY_POWERTOOLS_PROXY_SPEC` cùng `GODEBUG` qua các mục `WSLENV` `/u` đối với tác vụ WSL2.
+- **Ưu tiên phát hiện runtime Node 22.5+ hỗ trợ `node:sqlite` trên máy chủ SSH từ xa (gộp PR #117, cảm ơn `@dubhe`)**: Cập nhật [ssh-remote.mjs](lib/ssh-remote.mjs) để dò qua `nvm`, `fnm`, `mise`, `asdf`, `volta` và `~/.antigravity-hub-server/bin/agy-node` nhằm chọn phiên bản Node cao nhất hỗ trợ `node:sqlite`, bổ sung lọc khớp neo theo phân đoạn phiên bản và đảm bảo an toàn với `set -e`.
+
+### v2.16.13
+- **Chuyển đổi tiền tệ CNY sang tỷ giá thực tự động cập nhật ngầm (dự phòng cố định `6.7`, không có giao diện chỉnh tỷ giá)**: Bổ sung `createExchangeRateStore` trong [pricing.mjs](lib/pricing.mjs) tự động lấy tỷ giá USD sang CNY công khai miễn phí qua `createProxyFetcher()` (nguồn chính `open.er-api.com`, nguồn dự phòng `api.frankfurter.app`, lưu đệm cục bộ 24 giờ, dự phòng ngầm `6.7` khi ngoại tuyến) đồng thời gỡ bỏ ô nhập tỷ giá thủ công và ghi chú tỷ giá tham khảo khỏi Cài đặt và Bảng giá.
+- **Sửa lỗi thiếu thống kê cuối mỗi lượt trả lời và nút phân nhánh `...` trên Antigravity 2.35.2 (closes #111)**: Bổ sung hàm trợ giúp chuyên trách `findResponseActionRow()` duyệt ngược các phần tử cha trong một lượt vượt qua `[data-turn-content]` / `worked-for-collapsible`, gỡ lớp bọc tooltip đơn nút và nhận diện dự phòng theo tầng qua thuộc tính, ký tự biểu tượng, tooltip liên kết và siêu dữ liệu React fiber, đồng thời khôi phục bộ nhớ đệm `responseDoneCache`.
+- **Giữ nguyên độ rộng popover Mở nhanh Overview nhờ không gian trống bên trái trên cửa sổ hẹp (closes #110, gộp PR #109, cảm ơn `@qimengdunjia`)**: Thay thế mức co cố định `64vw` của `.pt-qp-pop` bằng giá trị đo động `--pt-qp-max-w` nhằm giữ bố cục rộng hai cột trên dải kích thước cửa sổ `960px–1468px` và tự dọn dẹp thuộc tính khi đóng, tắt hoặc gỡ bỏ.
+- **Bổ sung bản địa hóa tiếng Việt (`vi`) và tài liệu `docs/README_VI.md` (gộp PR #112, cảm ơn `@nhattuan612`)**: Mở rộng Powertools lên 10 ngôn ngữ hiển thị với đủ 623 mục `uiEntries` đồng bộ từ `v2.16.12`+, chuẩn hóa khớp biểu thức chính quy `Worked for` / `Đã xử lý` và gắn liên kết chuyển ngôn ngữ `Tiếng Việt` trên toàn bộ 10 tệp README.
+
+### v2.16.12
+- **Thiết kế lại giao diện Cài đặt theo danh mục kèm tìm kiếm trực tiếp xuyên suốt**: Tổ chức lại trang Cài đặt thành 5 danh mục phân đoạn phía trên (**Chung**, **Viền sáng & Thanh bên**, **Thống kê & Hội thoại**, **Tài khoản & Proxy**, **Hệ thống**) cùng thanh tìm kiếm trực tiếp; lồng 4 tùy chọn phụ (ẩn vòng xoay 4 chấm, chu kỳ vòng sáng Quota, nhấn thời lượng để mở rộng tool, tự động ghim dự án kéo thả) vào ngăn kéo của mục cha, loại bỏ 3 dòng cấu hình trùng lặp trong khi vẫn giữ nguyên dữ liệu đã lưu, gộp Xuất / Nhập / Đặt lại thành một hàng gọn gàng và giữ thẻ Giới thiệu luôn hiển thị ở cuối trang.
+- **Thêm 2 kiểu viền sáng thanh bên mới: Xung sáng bên trong và Hào quang bên ngoài**: Sử dụng viền động siêu mảnh 1px kết hợp 3 quầng sáng chuyển động và nhịp thở lệch pha, dải chuyển sắc mượt cho các bảng màu đa sắc, hào quang ngoài gọn gàng không bị cắt viền, khung xem trước cố định không giật layout, bản địa hóa đầy đủ và tinh chỉnh tương phản sáng/tối trong khi vẫn giữ **Quét đáy** làm mặc định.
+- **Hỗ trợ khởi chạy trực tiếp một bước trên macOS (closes #87, closes #101, gộp PR #105, cảm ơn `@puyialeng233-spec`)**: Bổ sung bộ khởi chạy cấu hình trực tiếp [launch-macos.mjs](scripts/launch-macos.mjs) cùng các nút dành riêng cho macOS trong Cài đặt (**Tạo biểu tượng khởi chạy**, **Hiển thị trong Finder**, **Xóa biểu tượng khởi chạy**, **Sao chép lệnh khởi chạy**) quản lý gói ứng dụng nhẹ `LSUIElement` `~/Applications/Antigravity (Powertools).app` với đồng bộ biểu tượng `.icns` và dọn dẹp `lsregister -f/-u` tự động.
+- **Thêm tùy chọn đơn vị Token, hiển thị tiền tệ CNY với tỷ giá tự động cập nhật ngầm và định dạng thời lượng theo giờ**:
+  - Bổ sung **Đơn vị Token** (`K / M / B` quốc tế tự đổi sang `B` từ 1 tỷ trở lên, hoặc `Wan / Yi` tiếng Trung) trên Tổng quan, Yêu cầu, Cửa sổ Context, Thống kê phiên, Subagent và chân phản hồi;
+  - Bổ sung **Đơn vị tiền tệ hiển thị** (`USD $` / `CNY ¥`) đồng bộ toàn bộ Tổng quan, Bảng giá, Yêu cầu, thống kê phiên và chân phản hồi, với tỷ giá USD sang CNY được tự động làm mới ngầm (lưu đệm cục bộ 24 giờ và dự phòng ngoại tuyến);
+  - Tự động chuyển các thời lượng `>= 1 giờ` sang định dạng giờ/phút/giây (`21h 53m 18s`) trong Thống kê phiên và Subagent, đồng thời định dạng `h:mm:ss` trong đồng hồ Tiến độ tác vụ.
+- **Cải thiện chi tiết giao diện và tương tác**: Khắc phục lỗi tự mở tooltip của Subagent đầu tiên khi nhấn vòng tròn Context (chỉ kích hoạt khi focus bằng bàn phím `:focus-visible`) và giới hạn vùng hover đúng tên Subagent; gỡ tooltip thừa trên quả cầu và tiêu đề Tiến độ tác vụ; loại bỏ dòng Cache window không còn dùng trong Thống kê phiên; thay chữ `stop` bị vỡ trên nút Dừng xem trước bằng biểu tượng SVG sắc nét.
+- **Tăng cường độ ổn định backend và bảo mật (chọn lọc PR #102, PR #103, PR #105, PR #106, cảm ơn `@puyialeng233-spec`)**:
+  - Thiết lập rõ `NODE_USE_ENV_PROXY: "0"` trong `sidecar.json` và worker cập nhật để cách ly biến môi trường proxy kế thừa từ hệ điều hành;
+  - Nhận diện `language_server_windows_*.exe` và `agy.exe` kèm kiểm tra `tasklist` an toàn (fail-closed), giữ nguyên `ANTIGRAVITY_USER_DATA_DIR` tùy chỉnh, kiểm tra email thông tin đăng nhập fail-closed bằng `.NET JavaScriptSerializer` và siết chặt cơ chế gán Quota đa tài khoản cùng khóa chống chuyển đổi đồng thời;
+  - Bổ sung giai đoạn `submitting`, `requestId` đơn điệu và `lastUpdateActionAt` trong `sidecar-ui.mjs` để loại bỏ tranh chấp poll khi cập nhật;
+  - Neo chặt đường dẫn gốc bằng `realpathSync.native` chống `TOCTOU` và kiểm tra `assertOwnedPath` trên mọi đường dẫn dọn dẹp/mở khóa trong [lifecycle.mjs](lib/lifecycle.mjs) và [update-manager.mjs](lib/update-manager.mjs).
 
 <details>
-<summary>查看历史版本（v2.10.0 - v2.16.14）</summary>
+<summary>Xem các phiên bản trước (v2.16.7 - v2.16.11)</summary>
 
-- **v2.16.14**：修复 Windows 切号凭据恢复超时（#120）与 WSL2 代理重启路径及环境变量透传（#113）；SSH 远端优先探测支持 `node:sqlite` 的 Node 22.5+ 运行时（PR #117，感谢 `@dubhe`）。
-- **v2.16.13**：人民币计价改用后台自动汇率；修复 Antigravity 2.35.2 回复底部操作栏挂载（#111）与窄窗快捷浮窗宽度（#110，感谢 `@qimengdunjia`）；新增越南语支持（PR #112，感谢 `@nhattuan612`）。
-- **v2.16.12**：设置页重构为分层分类与实时搜索；新增侧栏内/外脉冲流光样式、macOS 一次直启选项（#87/#101，感谢 `@puyialeng233-spec`）、Token 中文单位、人民币显示与多项安全稳定性加固。
-- **v2.16.11**：修复 SOCKS5 代理崩溃、多账号凭据隔离、Windows `.gemini` 联接点更新、Node 24 `.lnk` 扫描与自定义字重偏移；放宽自定义词典长度上限并合并社区贡献（#83/#86/#94/#98，感谢 `@Hi-Jiajun`、`@Nazumeki`、`@mutezebra`）。
-- **v2.16.10**：修复独立代理 HTTPS 隧道检查更新（#90，感谢 `@qimengdunjia`）与 Windows 输入法闪烁（#89）；新增配置导出/导入（#88）。
-- **v2.16.9**：Windows 重启器改为静态 Node 脚本消除杀软误报；修正短流缓冲尾包导致的峰值速度虚高。
-- **v2.16.8**：拖入超过 20 MB 本地文件自动转为原生文件引用（#46）；侧栏显示菜单翻译作用域隔离（PR #82，感谢 `@statertly-pixel`）。
-- **v2.16.7**：新增法、日、韩、德、西、俄六语种模块化语言包（PR #80，感谢 `@oxibys`），修复 Windows Terminal 残留（#61）。
-- **v2.16.0 - v2.16.6**：合并 `agy` CLI 用量统计、本地字体与字重设置、拖拽文件夹建项目、侧栏运行中监控分组与流光、每轮底栏统计与多项跨平台修复。
-- **v2.15.0 - v2.15.2**：新增工作时输入框 WebGL 流光、标题栏快捷概览浮窗（#32，感谢 `@Hi-Jiajun`）、原生搜索全文检索（#24，感谢 `@wangbingnan136`）与文件右键动态「打开方式 >」。
-- **v2.14.0 - v2.14.3**：适配 Antigravity 2.35.0、Windows + WSL2 后端支持（#21，感谢 `@Hopeless`）、修复多账号添加回退（#22/#23）与子智能体进度状态。
-- **v2.13.0 - v2.13.9**：适配 Antigravity 2.34.0、多账号切换、免 TUN 独立代理、SSH 远端统计、NAS 路径右键菜单、缓存异常标红、繁體中文、输入框额度光环与用户消息气泡着色。
-- **v2.10.0 - v2.12.10**：适配 Antigravity 2.32/2.33、应用内校验更新、组件声明缓存、原位消息编辑、上下文与速度双浮窗、任务栏未读数与本地文件右键菜单。
+### v2.16.11
+- **Sửa lỗi crash sidecar khi dùng Proxy SOCKS5 và tăng độ ổn định khi khởi động lại kèm Proxy (#93, #64)**: Bỏ `NODE_USE_ENV_PROXY`, chuyển `lib/pricing.mjs` sang `createProxyFetcher()`, nâng timeout ACK trên Windows lên 6 giây và giữ cooldown chặn relaunch qua các chu kỳ poll.
+- **Sửa lỗi lẫn thông tin đăng nhập đa tài khoản và giải mã tiền tố Keyring macOS (#97, #95)**: Thêm `refreshHash` và kiểm tra chống ghi đè chéo, xử lý dọn dẹp `language_server.exe` trước khi khôi phục thông tin đăng nhập, kiểm tra đối chiếu `fromLsAddress` và giải mã tiền tố `go-keyring-base64:` trên macOS.
+- **Hỗ trợ NTFS junction `.gemini` trên Windows và sửa kẹt banner cài đặt trên Aux Pane (#96, #100)**: Cho phép symlink/junction ở thư mục gốc trong `assertOwnedPath` nhưng vẫn chặn symlink lồng bên trong, hỗ trợ fallback copy `EXDEV` khác phân vùng.
+- **Sửa độ đậm font tùy chỉnh không đều và lệch `font-variation-settings` trên `body`**: Dùng thang biến `--agy-fw-*` đồng bộ trong `lib/native-ui.js`.
+- **Sửa lỗi hỏng bộ nhớ Node 24 trên Windows khi quét shortcut `.lnk`**: Thay bằng bộ quét byte không cấp phát (`containsFoldedBytes`) trong `lib/launcher.mjs`.
+- **Nâng giới hạn mục `custom-i18n.json` lên 2000 ký tự và gộp 3 PR cộng đồng (#94, PR #98, PR #86, PR #83)**.
+
+### v2.16.10
+- **Sửa lỗi HTTPS tunnel bỏ qua Proxy khi kiểm tra cập nhật (PR #92, #90)**.
+- **Sửa nhấp nháy cửa sổ gõ tiếng (IME) trên Windows trong các lượt gọi tool dài (#89)**.
+- **Thêm Xuất / Nhập cài đặt cá nhân dạng JSON (#88)**: Loại bỏ thông tin xác thực trong URL Proxy và tách riêng các khóa bí mật/đa tài khoản cục bộ.
+
+### v2.16.9
+- **Thay thế bộ khởi động lại PowerShell/`.lnk` trên Windows bằng static Node.js worker (`scripts/relaunch-worker.mjs`)** để loại bỏ cảnh báo nhầm từ AV/EDR doanh nghiệp.
+- **Sửa giá trị đỉnh tốc độ (`peakTps`) bị thổi phồng** do luồng tool-call ngắn hoặc buffer flush cuối lượt.
+
+### v2.16.8
+- **Chuyển tệp kéo thả quá dung lượng (> 20 MB) thành tham chiếu tệp gốc (#46)**.
+- **Giới hạn phạm vi dịch menu hiển thị ở thanh bên trong ngữ cảnh menu (PR #82)** để không làm biến dạng tên dự án, hội thoại hoặc khối code.
+
+### v2.16.7
+- **Hỗ trợ đa ngôn ngữ nguyên bản (gồm PR #80 tiếng Pháp)** với kiến trúc tải gói ngôn ngữ theo yêu cầu (`lib/locales/`), tự nhận diện ngôn ngữ hệ điều hành và ghi đè qua `custom-i18n.json`.
 
 </details>
 
+Xem toàn bộ lịch sử phiên bản đầy đủ tại [README_EN.md](README_EN.md#changelog).
+
 ---
 
-## 协议与链接
+## Giấy phép & liên kết
 
-- **开源协议**：[MIT License](LICENSE)（日期范围日历交互改编自 HextaUI，基于 `react-day-picker` 与 `date-fns`，许可见 [lib/vendor/NOTICE.txt](lib/vendor/NOTICE.txt)）
-- **问题反馈**：[GitHub Issues](https://github.com/WhiteBr1ck/agy-powertools/issues)（提交时请附上操作系统、Antigravity 版本和插件版本）
-- **友情链接**：[LINUX DO](https://linux.do/) - 新的理想型社区
+- **Giấy phép**: [MIT License](LICENSE) (lịch chọn khoảng ngày tùy biến từ HextaUI dùng `react-day-picker` và `date-fns`; xem [lib/vendor/NOTICE.txt](lib/vendor/NOTICE.txt))
+- **Báo lỗi**: [GitHub Issues](https://github.com/WhiteBr1ck/agy-powertools/issues) (vui lòng ghi rõ hệ điều hành, phiên bản Antigravity và phiên bản plugin)
+- **Cộng đồng**: [LINUX DO](https://linux.do/)
